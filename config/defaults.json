@@ -1,0 +1,8 @@
+{
+    "gridColumns":  4,
+    "iconSizePct":  100,
+    "animations":  true,
+    "defaultMode":  "drawer",
+    "defaultStyle":  "hyperos",
+    "gridRows":  6
+}

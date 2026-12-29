@@ -1,0 +1,19 @@
+{
+    "name":  "Nothing OS Launcher",
+    "desc":  "Monochrome dot-matrix vibe, stark contrast grid \u0026 minimalist industrial dock.",
+    "iconShape":  "circle",
+    "accent":  "#FFFFFF",
+    "bgTint":  "#0A0A0A",
+    "animStyle":  "crisp",
+    "showLabels":  false,
+    "id":  "nothing",
+    "allowIconResize":  true,
+    "folderStyle":  "mono_outline",
+    "cornerDp":  28,
+    "brand":  "Nothing",
+    "version":  1,
+    "rows":  6,
+    "dockSlots":  4,
+    "columns":  4,
+    "dockStyle":  "transparent"
+}

@@ -1,0 +1,13 @@
+{
+    "accent":  "#2563EB",
+    "id":  "kk_hyperos_icons",
+    "desc":  "Soft rounded squircle icons with vivid modern color balance.",
+    "resizable":  true,
+    "version":  1,
+    "tintMode":  "none",
+    "name":  "KK HyperOS Icons",
+    "cornerDp":  18,
+    "monochrome":  false,
+    "folder":  "hyperos",
+    "shape":  "squircle"
+}

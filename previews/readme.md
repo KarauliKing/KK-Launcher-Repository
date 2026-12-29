@@ -1,0 +1,1 @@
+# Previews\nOptional PNG/WebP preview thumbnails referenced by manifest.json.

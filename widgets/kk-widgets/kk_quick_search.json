@@ -1,0 +1,10 @@
+{
+    "version":  1,
+    "heightRows":  1,
+    "desc":  "One-tap Home search capsule jumping straight to App Drawer search.",
+    "name":  "KK Search Bar",
+    "kind":  "search",
+    "id":  "kk_quick_search",
+    "accent":  "#0EA5E9",
+    "widthCols":  4
+}

@@ -1,0 +1,13 @@
+{
+    "accent":  "#8B5CF6",
+    "id":  "kk_minimal_icons",
+    "desc":  "Soft pastel tinted pebble framing for ultra-clean home screens.",
+    "resizable":  true,
+    "version":  1,
+    "tintMode":  "pastel",
+    "name":  "KK Minimal Icons",
+    "cornerDp":  20,
+    "monochrome":  false,
+    "folder":  "custom",
+    "shape":  "pebble"
+}

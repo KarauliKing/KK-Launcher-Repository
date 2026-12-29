@@ -1,0 +1,13 @@
+{
+    "accent":  "#EB0028",
+    "id":  "kk_oneplus_icons",
+    "desc":  "Balanced bold circular framing with crisp red highlight badges.",
+    "resizable":  true,
+    "version":  1,
+    "tintMode":  "none",
+    "name":  "KK OnePlus Icons",
+    "cornerDp":  28,
+    "monochrome":  false,
+    "folder":  "oneplus",
+    "shape":  "circle"
+}

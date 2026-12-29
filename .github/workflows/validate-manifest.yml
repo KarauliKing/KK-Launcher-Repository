@@ -1,0 +1,43 @@
+name: Validate KK Launcher Manifest
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify JSON syntax, safe paths, no executables & SHA-256 checksums
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re, sys
+          root = os.getcwd()
+          banned = ('.apk', '.dex', '.jar', '.so', '.exe', '.sh', '.js')
+          for dp, _, files in os.walk(root):
+              if '.git' in dp: continue
+              for fn in files:
+                  if fn.lower().endswith(banned):
+                      sys.exit(f"BLOCKED executable asset: {fn}")
+          mf_path = os.path.join(root, 'manifest', 'manifest.json')
+          mf = json.load(open(mf_path, encoding='utf-8'))
+          base = 'https://raw.githubusercontent.com/KarauliKing/KK-Launcher-Repository/main/'
+          for group in ('launchers', 'iconPacks', 'widgets'):
+              for item in mf.get(group, []):
+                  if not re.match(r'^[a-z0-9_]{1,40}$', item['id']):
+                      sys.exit(f"Invalid ID: {item['id']}")
+                  url = item['downloadUrl']
+                  if not url.startswith(base) or '..' in url:
+                      sys.exit(f"Unsafe URL: {url}")
+                  rel = url[len(base):]
+                  fpath = os.path.join(root, rel)
+                  if not os.path.isfile(fpath):
+                      sys.exit(f"Missing file: {rel}")
+                  json.load(open(fpath, encoding='utf-8'))
+                  actual = hashlib.sha256(open(fpath, 'rb').read()).hexdigest().lower()
+                  if actual != item['sha256'].lower():
+                      sys.exit(f"SHA-256 mismatch for {rel}: expected {item['sha256']} got {actual}")
+          print("Manifest OK — all JSON packs verified!")
+          PY

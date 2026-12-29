@@ -1,0 +1,1 @@
+# Themes\nReserved for future wallpaper-matched color palettes & declarative theme bundles.

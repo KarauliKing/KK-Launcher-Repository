@@ -1,0 +1,19 @@
+{
+    "name":  "XOS Launcher",
+    "desc":  "Sporty vibrant accents, energetic 5x6 grid \u0026 angled visual energy.",
+    "iconShape":  "rounded_square",
+    "accent":  "#10B981",
+    "bgTint":  "#0A1A16",
+    "animStyle":  "snappy",
+    "showLabels":  true,
+    "id":  "xos",
+    "allowIconResize":  true,
+    "folderStyle":  "sharp_card",
+    "cornerDp":  12,
+    "brand":  "Infinix",
+    "version":  1,
+    "rows":  6,
+    "dockSlots":  5,
+    "columns":  5,
+    "dockStyle":  "accent_bar"
+}

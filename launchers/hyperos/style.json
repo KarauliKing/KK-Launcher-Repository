@@ -1,0 +1,19 @@
+{
+    "name":  "HyperOS Launcher",
+    "desc":  "Smooth rounded squircles, balanced 4x6 layout \u0026 soft translucent folders.",
+    "iconShape":  "squircle",
+    "accent":  "#2563EB",
+    "bgTint":  "#0F172A",
+    "animStyle":  "fluid",
+    "showLabels":  true,
+    "id":  "hyperos",
+    "allowIconResize":  true,
+    "folderStyle":  "large_tile",
+    "cornerDp":  18,
+    "brand":  "HyperOS",
+    "version":  1,
+    "rows":  6,
+    "dockSlots":  4,
+    "columns":  4,
+    "dockStyle":  "glass_bar"
+}

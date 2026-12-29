@@ -1,0 +1,10 @@
+{
+    "version":  1,
+    "heightRows":  1,
+    "desc":  "Today\u0027s weekday, date \u0026 month inside a sleek frosted card.",
+    "name":  "KK Calendar Card",
+    "kind":  "calendar",
+    "id":  "kk_calendar_strip",
+    "accent":  "#3B82F6",
+    "widthCols":  2
+}

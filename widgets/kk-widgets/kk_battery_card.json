@@ -1,0 +1,10 @@
+{
+    "version":  1,
+    "heightRows":  1,
+    "desc":  "Live 5-tier color-changing battery meter \u0026 charging badge.",
+    "name":  "KK Battery Pill",
+    "kind":  "battery",
+    "id":  "kk_battery_card",
+    "accent":  "#22C55E",
+    "widthCols":  2
+}
