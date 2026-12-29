@@ -1,1 +1,0 @@
-# Custom Widgets\nPlace future declarative JSON widget templates here and register them in /manifest/manifest.json.
