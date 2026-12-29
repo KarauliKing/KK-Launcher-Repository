@@ -4,7 +4,7 @@ Public read-only declarative JSON content repository powering **KK Launcher** (z
 
 ## Structure
 - \/launchers\ — 9 brand-inspired launcher style JSON packs (\ios\, \oneplus\, \
-othing\, \hyperos\, \coloros\, \oxygenos\, \oneui\, \xos\, \og\)
+othing\, \hyperos\, \coloros\, \oxygenos\, \oneui\, \xos\, \og\)
 - \/icons\ — Declarative KK Icon Packs (\ios\, \oneplus\, \
 othing\, \hyperos\, \custom\)
 - \/widgets\ — Native KK Widget descriptors + stock-compatible metadata
